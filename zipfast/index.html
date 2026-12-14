@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="ZipFast — an offline archive extractor and creator for Android. Open ZIP, RAR, 7Z and more, and fix garbled file names. No fullscreen ads.">
+  <title>ZipFast</title>
+  <style>
+    :root{--accent:#4f46e5;--dark:#312e81;--bg:linear-gradient(160deg,#e0e7ff 0%,#4f46e5 60%,#1e1b4b 100%)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;line-height:1.6;min-height:100vh;background:var(--bg);color:#222}
+    .wrap{max-width:860px;margin:40px auto;padding:28px;background:rgba(255,255,255,0.96);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,0.15)}
+    .hero{text-align:center;padding:16px 0 8px}
+    .hero img.icon{width:96px;height:96px;border-radius:22px;box-shadow:0 6px 18px rgba(0,0,0,0.2)}
+    .hero h1{font-size:2.2rem;color:var(--dark);margin-top:12px}
+    .hero p{color:#555;margin-top:8px;font-size:1.1rem}
+    .badge{display:inline-block;margin-top:14px;padding:10px 18px;border-radius:8px;background:#eef2ff;color:var(--dark);font-weight:600}
+    h2{color:var(--accent);margin:26px 0 8px;font-size:1.15rem;letter-spacing:.03em}
+    ul{padding-left:22px}
+    li{margin:4px 0}
+    .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+    .shots img{width:100%;height:auto;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,0.15)}
+    footer{margin-top:28px;text-align:center;color:#666;font-size:0.9rem}
+    footer a{color:var(--dark)}
+    @media (max-width:600px){.wrap{margin:16px;padding:18px}.hero h1{font-size:1.6rem}.shots{grid-template-columns:1fr 1fr 1fr;gap:8px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p><a href="../" style="color:var(--dark)">&larr; HJApp</a></p>
+    <section class="hero">
+      <img class="icon" src="icon.png" alt="ZipFast app icon">
+      <h1>ZipFast</h1>
+      <p>Open, preview and create archives on your phone, offline. No fullscreen ads, no account.</p>
+      <span class="badge">Android · Free · One small banner ad</span>
+    </section>
+
+    <p style="margin-top:22px">ZipFast is an archive extractor and creator for Android. Everything is processed on your device: your archives and files are never uploaded.</p>
+
+    <div class="shots">
+      <img src="screenshots/home.jpg" alt="ZipFast home screen" loading="lazy">
+      <img src="screenshots/viewer.jpg" alt="Browsing the contents of an archive" loading="lazy">
+      <img src="screenshots/create.jpg" alt="Creating a new archive" loading="lazy">
+    </div>
+
+    <h2>OPEN ALMOST ANY ARCHIVE</h2>
+    <p>ZIP, RAR and RAR5, 7Z, TAR (with GZ, BZ2 or XZ), ISO and CAB. Split sets such as <code>.7z.001</code> and <code>.zip.001</code> open as one archive, starting from any volume. Password-protected ZIP (AES-256) and 7Z files, including encrypted file names, are supported. Open an archive straight from Gmail, your browser, chat apps or a file manager with "Open with ZipFast".</p>
+
+    <h2>FIX GARBLED FILE NAMES</h2>
+    <p>Archives made on a PC with a Korean, Japanese or Chinese system language often show broken names. Switch the name encoding to CP949, Shift-JIS, GBK or UTF-8, and the names are repaired right away (ZIP files).</p>
+
+    <h2>LOOK INSIDE FIRST</h2>
+    <ul>
+      <li>Browse folders inside an archive without extracting it</li>
+      <li>Preview images and text files directly from the archive</li>
+      <li>Tick just the files or folders you want and extract only those</li>
+      <li>Choose where files go, and what happens to files that already exist: skip, overwrite or rename</li>
+    </ul>
+
+    <h2>CREATE ARCHIVES</h2>
+    <ul>
+      <li>ZIP, 7Z and TAR.GZ, with four compression levels</li>
+      <li>AES-256 password protection for ZIP and 7Z</li>
+      <li>Split big archives into 10 MB, 25 MB, 100 MB or custom-size volumes</li>
+    </ul>
+
+    <h2>MANAGE YOUR FILES</h2>
+    <p>A built-in Files tab holds everything you extract or create. Open files in other apps, share them, rename, move, delete and make folders. "Save a copy to…" sends files to any folder you pick, using Android's folder picker, so ZipFast needs no storage permission for that.</p>
+
+    <h2>BUILT TO BE SAFE</h2>
+    <ul>
+      <li>Archives that try to write outside the target folder (the "Zip Slip" trick) are blocked</li>
+      <li>Big archives are processed without freezing the app, and any job can be cancelled</li>
+      <li>Light and dark themes</li>
+      <li>English and Korean (한국어)</li>
+    </ul>
+
+    <p style="margin-top:22px;color:#555;font-size:.95rem">Extracting RAR archives is supported; creating RAR archives is not.</p>
+
+    <footer>
+      <p><a href="privacy-policy.html">Privacy Policy</a></p>
+      <p>&copy; 2026 HJ App. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
